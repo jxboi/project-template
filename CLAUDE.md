@@ -29,7 +29,7 @@ Three roles, each in a fresh thread or subagent, so nobody grades their own work
 
 One builder at a time. Repeat until every feature passes and the judge approves every screen.
 
-Hand simple jobs to the `helper` subagent, which runs on a cheaper model: installing packages, running tests and builds, reading logs, and searching files. Building, verifying, judging and merge conflicts stay with the three roles. The helper's report never makes a feature `passing` by itself.
+Two subagents run on a cheaper model, and both only report. Use `test-runner` to run the automated tests, and `scout`, not the built-in Explore agent, to search files and read long logs. Building, verifying and judging stay with the three roles. A report from either one never makes a feature `passing` by itself.
 
 Feature descriptions and checks in `features.json` are the contract. If one looks wrong, correct it only to match the vision or design rules, and log the change in `docs/decisions.md`.
 
