@@ -1,0 +1,14 @@
+[
+  {
+    "id": "app-shell",
+    "screen": "all",
+    "description": "The app runs on a phone-sized screen with one command",
+    "checks": [
+      "README has working commands to install, run and test",
+      "The page loads with no console errors",
+      "At 390 px and 320 px wide there is no sideways scroll",
+      "FILL: replace this check, then add the other features below this one"
+    ],
+    "status": "failing"
+  }
+]
