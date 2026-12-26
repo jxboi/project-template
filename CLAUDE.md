@@ -23,7 +23,7 @@ Only the owner can lift the hold, by saying so in a message. If any file still c
 
 Three roles, each in a fresh thread or subagent, so nobody grades their own work.
 
-1. **Builder** takes the first feature in `features.json` with status `failing` and builds only that. It commits and says how to see it running.
+1. **Builder** takes the first feature in `features.json` with status `failing` and builds only that. It uses the `less-ui` skill for anything a user sees. It commits and says how to see it running.
 2. **Verifier** uses the `verifier` skill on the running app. Only the verifier changes a feature's status to `passing`.
 3. **Judge** uses the `judge` skill once every feature on a screen passes. Its findings go back to the builder.
 
